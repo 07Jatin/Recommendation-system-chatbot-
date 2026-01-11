@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.env
+
+# Large Data Files
+data/train.csv
+data/dataset.csv
+*.csv
+!data/music.csv
+
+# Generated
+data/generated_dataset.json
